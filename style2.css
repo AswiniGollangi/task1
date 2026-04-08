@@ -1,0 +1,37 @@
+.container1
+{
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+
+}
+.container2
+{
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+
+}
+.card
+{
+    width: 20.3%;
+    background-color: rgb(29, 27, 28);
+
+}
+.image
+{
+    width: 100%;
+}
+
+.text{
+    display: inline-block;
+    color: red;
+    padding: 5px 10px;
+    
+}
